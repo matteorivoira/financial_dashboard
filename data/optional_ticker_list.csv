@@ -1,0 +1,42 @@
+ticker,company,group
+AAPL,Apple,Technology
+MSFT,Microsoft,Technology
+NVDA,NVIDIA,Technology
+GOOGL,Alphabet,Technology
+META,Meta Platforms,Technology
+AMZN,Amazon,Consumer Discretionary
+ORCL,Oracle,Technology
+CRM,Salesforce,Technology
+ADBE,Adobe,Technology
+TSLA,Tesla,Consumer Discretionary
+NKE,Nike,Consumer Discretionary
+LULU,Lululemon,Consumer Discretionary
+SBUX,Starbucks,Consumer Discretionary
+MCD,McDonald's,Consumer Discretionary
+LVMUY,LVMH,Luxury
+RACE,Ferrari,Luxury
+JPM,JPMorgan Chase,Financials
+BAC,Bank of America,Financials
+GS,Goldman Sachs,Financials
+MS,Morgan Stanley,Financials
+V,Visa,Financials
+MA,Mastercard,Financials
+BLK,BlackRock,Financials
+JNJ,Johnson & Johnson,Healthcare
+UNH,UnitedHealth Group,Healthcare
+PFE,Pfizer,Healthcare
+LLY,Eli Lilly,Healthcare
+MRK,Merck,Healthcare
+BA,Boeing,Industrials
+CAT,Caterpillar,Industrials
+LMT,Lockheed Martin,Industrials
+RTX,RTX,Industrials
+GE,GE Aerospace,Industrials
+XOM,Exxon Mobil,Energy
+CVX,Chevron,Energy
+COP,ConocoPhillips,Energy
+KO,Coca-Cola,Consumer Staples
+PEP,PepsiCo,Consumer Staples
+PG,Procter & Gamble,Consumer Staples
+COST,Costco,Consumer Staples
+
